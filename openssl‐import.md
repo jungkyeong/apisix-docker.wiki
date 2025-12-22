@@ -16,4 +16,9 @@
 5. Negotiated TLS1.3 group: X25519MLKEM768
 - X25519 (기존 ECDH) 과 ML-KEM-768 (양자내성 KEM) 이 결합된 하이브리드 키교환 방식
 
+### 검증 테스트
+`LD_LIBRARY_PATH=$HOME/pqc_test/kyber-gateway/apisix-docker/openssl/openssl-3.5.4 $HOME/pqc_test/kyber-gateway/apisix-docker/openssl/openssl-3.5.4/apps/openssl s_client -connect localhost:9204 -tls1_3`
+
+
+
 
